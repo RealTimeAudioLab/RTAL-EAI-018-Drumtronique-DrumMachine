@@ -1,6 +1,6 @@
 # RealTimeAudioLab DRUMTRONIQUE
 
-**V1.0.0 FINAL · 28 November 2026 · GPL-3.0-only · Documentation REV3**
+**V1.0.0 FINAL · 28 November 2026**
 
 *Real-time drum synthesis · Advanced sequencing · Live performance*
 
