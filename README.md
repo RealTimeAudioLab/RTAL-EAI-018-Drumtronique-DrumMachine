@@ -1,8 +1,8 @@
 # RealTimeAudioLab DRUMTRONIQUE
 
-**V1.0.0 FINAL · 28 November 2026**
+**Real-time drum synthesis · Advanced sequencing · Live performance**
 
-*Real-time drum synthesis · Advanced sequencing · Live performance*
+**V1.0.0 FINAL · 28 November 2026**
 
 ![DRUMTRONIQUE enclosure visualization and MAIN sound editor](assets/gui/device-front.jpg)
 
@@ -186,4 +186,3 @@ RealTimeAudioLab implemented the ESP32-S3 port, ten-channel integration, touch s
 
 **With sincere thanks to [Federico Ciapi (fc79)](https://github.com/fc79) for [the original drumtonic project](https://github.com/fc79/drumtonic).**
 
-[Sound Matcher RTD compatibility patch](tools/DRUMTRONIQUE_Sound_Matcher_RTD_Compatibility.zip) — required for FINAL-compatible kit import/export from the unpatched RC3/RC6 tool.
