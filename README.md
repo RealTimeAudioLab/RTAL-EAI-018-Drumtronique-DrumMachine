@@ -13,7 +13,7 @@ DRUMTRONIQUE is an independent, standalone ten-channel drum synthesizer and perf
 ## Quick start
 
 1. Download the [firmware and Factory Library](https://github.com/RealTimeAudioLab/RTAL-EAI-018-Drumtronique-DrumMachine/releases).
-2. Follow [BUILD.md](BUILD.md) and [hardware notes](schematic/HARDWARE.md). Back up SD; no data migration required.
+2. Follow [BUILD.md](../schematic/BUILD.md) and [hardware notes](../schematic/HARDWARE.md). Back up SD; no data migration required.
 3. Compile the matching sketch folder and INO, upload, verify MIDI and audio.
 4. For PC sound design, download the **complete RC7 FIX1 Windows ZIP** from [Releases](https://github.com/RealTimeAudioLab/RTAL-EAI-018-Drumtronique-DrumMachine/releases), extract and start the EXE next to `_internal`.
 
@@ -38,44 +38,42 @@ DRUMTRONIQUE is an independent, standalone ten-channel drum synthesizer and perf
 
 ## Documentation
 
-- [Build](BUILD.md) · [File formats](FILE_FORMATS.md) · [Changelog](CHANGELOG.md)
-- [MIDI chart PDF](docs/DRUMTRONIQUE_MIDI_Implementation_Chart.pdf) · [XLSX](docs/DRUMTRONIQUE_MIDI_Implementation_Chart.xlsx)
-- [Hardware schematic and modification](schematic/HARDWARE.md)
-- [Release validation](VALIDATION.md)
+- [Build](../schematic/BUILD.md)
+- [MIDI chart PDF](../midi/DRUMTRONIQUE_MIDI_Implementation_Chart.pdf) · [XLSX](../midi/DRUMTRONIQUE_MIDI_Implementation_Chart.xlsx)
+- [Hardware schematic and modification](../schematic/HARDWARE.md)
 
-- [Sound Matcher Manual (DE, PDF)](docs/DRUMTRONIQUE_Sound_Matcher_Manual_DE.pdf)
-- [Sound Matcher Manual (EN, PDF)](docs/DRUMTRONIQUE_Sound_Matcher_Manual_EN.pdf)
-- [Sound Matcher guide / overview](SOUND_MATCHER.md)
+- [Sound Matcher Manual (DE, PDF)](../docs/DRUMTRONIQUE_Sound_Matcher_Manual_DE.pdf)
+- [Sound Matcher Manual (EN, PDF)](../docs/DRUMTRONIQUE_Sound_Matcher_Manual_EN.pdf)
+- [Sound Matcher guide / overview](../sound-matcher/SOUND_MATCHER.md)
 
-- [Bedienungshandbuch (DE, PDF)](docs/DRUMTRONIQUE_V1_0_1_Manual_DE.pdf)
-- [User Manual (EN, PDF)](docs/DRUMTRONIQUE_V1_0_1_Manual_EN.pdf)
-- [DSP Architecture & Performance Analysis (DE, PDF)](docs/DRUMTRONIQUE_V1_0_1_DSP_Architecture_Performance_DE.pdf)
-- [DSP Architecture & Performance Analysis (EN, PDF)](docs/DRUMTRONIQUE_V1_0_1_DSP_Architecture_Performance_EN.pdf)
-- [Quick user guide (DE/EN)](USER_GUIDE.md)
-- [MIDI implementation](MIDI_IMPLEMENTATION.md)
+- [Bedienungshandbuch (DE, PDF)](../docs/DRUMTRONIQUE_V1_0_1_Manual_DE.pdf)
+- [User Manual (EN, PDF)](../docs/DRUMTRONIQUE_V1_0_1_Manual_EN.pdf)
+- [DSP Architecture & Performance Analysis (DE, PDF)](../docs/DRUMTRONIQUE_V1_0_1_DSP_Architecture_Performance_DE.pdf)
+- [DSP Architecture & Performance Analysis (EN, PDF)](../docs/DRUMTRONIQUE_V1_0_1_DSP_Architecture_Performance_EN.pdf)
+- [MIDI implementation](../midi/MIDI_IMPLEMENTATION.md)
 - [Credits](CREDITS.md) · [GPL license](LICENSE)
 
 ## Interface tour
 
-The enclosure and eleven interface illustrations below are retouched visualizations supplied by RealTimeAudioLab; they are for presentation and may differ in styling or proportions from the live display. The MIDI and system-monitor illustrations are also retouched visualizations. Original reference photographs are also available in [assets/hardware](assets/hardware/).
+The enclosure and eleven interface illustrations below are retouched visualizations supplied by RealTimeAudioLab; they are for presentation and may differ in styling or proportions from the live display. The MIDI and system-monitor illustrations are also retouched visualizations. Original reference photographs are also available in [assets/hardware](../assets/hardware/).
 
 ### Sound editor
 
 Select one of ten drum channels. Edit oscillator, noise and mix parameters with a four-slider layout; hold parameter labels for contextual help.
 
-![Sound editor](assets/gui/main.jpg)
+![Sound editor](../assets/gui/main.jpg)
 
 ### Step sequencer
 
 Program rhythm variations, mute or solo tracks, choose recording mode and access live tools. Step navigation appears only when multiple pages are needed.
 
-![Step sequencer](assets/gui/sequencer.jpg)
+![Step sequencer](../assets/gui/sequencer.jpg)
 
 ### Sequencer menu
 
 Timing, MIDI and diagnostics are grouped separately to keep the performance surface clear.
 
-![Sequencer menu](assets/gui/menu.jpg)
+![Sequencer menu](../assets/gui/menu.jpg)
 
 ### Timing setup
 
@@ -155,7 +153,7 @@ Choose separate Input and Output directories via Browse. Set Workers (default 2)
 
 **Research:** RC6 RESEARCH implemented B0_ORIGINAL as a standalone native C renderer: two soft-clipped square oscillators, weighted mix, one-pole low-pass and exponential decay. Prior binary audit indicates RC7 FIX1 integrates Dual Square optimization and JSON saving in Studio. No FINAL RTD export or ESP32 Dual Square synthesis.
 
-See [SOUND_MATCHER.md](SOUND_MATCHER.md) and the bilingual manuals for installation, workflows and exact algorithm details. The Windows tool is separate from the FINAL firmware release.
+See [SOUND_MATCHER.md](../sound-matcher/SOUND_MATCHER.md) and the bilingual manuals for installation, workflows and exact algorithm details. The Windows tool is separate from the FINAL firmware release.
 
 ## Build and installation
 
@@ -196,7 +194,7 @@ Compile and upload the complete firmware source. Verify MIDI reception, audio ou
 
 DIN MIDI and USB MIDI Device share the same engine. Send notes 53–62 to trigger the ten drums; CC14 selects the edit drum; CC7 controls master level; CC32 selects kit (0), pattern (1) or song (2) bank and Program Change selects a slot. The 24 sound parameters are assignable through MIDI Learn. USB MIDI and DIN MIDI support clock and transport; use a single clock master. In INT, CLOCK OUT sends clock and start/stop over both interfaces. EXT does not echo incoming clock. USB MIDI Host, USB audio, MIDI Thru, sequencer note transmission, CC feedback and SysEx are not included in V1.0.0.
 
-See the [MIDI implementation](MIDI_IMPLEMENTATION.md) for complete factory mappings and performance CCs.
+See the [MIDI implementation](../midi/MIDI_IMPLEMENTATION.md) for complete factory mappings and performance CCs.
 
 ## Release scope and attribution
 
