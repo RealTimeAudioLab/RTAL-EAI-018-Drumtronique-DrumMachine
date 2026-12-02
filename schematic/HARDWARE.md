@@ -8,4 +8,4 @@
 
 **EN:** Existing reference schematic with corrected metadata, not a redesigned/validated circuit. PCM1808 is optional in the reference and unused by the firmware. The depicted 3.3 V 6N138 supply is below the recommended 4.5 V minimum in the datasheet referenced in the audit. Verify the MIDI input electrically before replication; never apply 5 V to an ESP32-S3 GPIO. No untested circuit change is proposed. Enabled GPIO5 display reset uses 220 Ω to the reset node; keep existing 10 kΩ/1 µF; check board revision first.
 
-[Build and wiring](../BUILD.md)
+[Build and wiring](../schematic/BUILD.md)
