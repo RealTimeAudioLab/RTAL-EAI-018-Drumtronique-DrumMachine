@@ -19,11 +19,11 @@ RC6 RESEARCH implementierte B0_ORIGINAL als eigenständigen nativen C-Renderer: 
 ### Source-based technical overview
 RC3 (historical) interface / RC6 RESEARCH · Documentation REV4
 
-![Professional launcher](assets/sound-matcher/launcher.jpg)
+![Professional launcher](../assets/sound-matcher/launcher.jpg)
 
-- [Sound Matcher Manual (DE, PDF)](docs/DRUMTRONIQUE_Sound_Matcher_Manual_DE.pdf)
-- [Sound Matcher Manual (EN, PDF)](docs/DRUMTRONIQUE_Sound_Matcher_Manual_EN.pdf)
-- [Sound Matcher guide / overview](SOUND_MATCHER.md)
+- [Sound Matcher Manual (DE, PDF)](../docs/DRUMTRONIQUE_Sound_Matcher_Manual_DE.pdf)
+- [Sound Matcher Manual (EN, PDF)](../docs/DRUMTRONIQUE_Sound_Matcher_Manual_EN.pdf)
+- [Sound Matcher guide / overview](README.md)
 
 ## DE
 
@@ -45,15 +45,15 @@ Use existing RTD wählen und Kopie eines FINAL-Kits importieren. Kanal 1–10, S
 
 RC7 FIX1 schreibt laut Binäraudit RDTK; der frühere Patch ist für diese Version nicht erforderlich. Clean-PC- und Hardware-Roundtrip-Test offen. Use existing RTD / Import RTD mit einer Kopie eines FINAL-Kits nutzen, um übrige Kanäle und Master zu erhalten. Batch-Zuordnungen und interne Vorlagen kontrollieren.
 
-![Studio](assets/sound-matcher/studio.jpg)
+![Studio](../assets/sound-matcher/studio.jpg)
 
-![Analysis](assets/sound-matcher/analysis.jpg)
+![Analysis](../assets/sound-matcher/analysis.jpg)
 
 ### Kit Builder
 
 Import RTD lädt ein vollständiges Basis-Kit. WAV weist den zehn Zeilen Referenzen zu; Edit bearbeitet alle 24 Parameter, Original und Preview dienen der Kontrolle. Quality wählen, Optimize all startet die zugewiesenen Sounds nacheinander; nicht zugewiesene Zeilen behalten ihre bisherigen Basis- oder Editwerte. Save project speichert Projektversion 2 inklusive WAV-Daten und SHA-256; Open project lädt und prüft diese. Name und Slot setzen, Export RTD erstellt ein komplettes Kit.
 
-![Kit Builder](assets/sound-matcher/kit-builder.jpg)
+![Kit Builder](../assets/sound-matcher/kit-builder.jpg)
 
 ### Batch Converter
 
@@ -63,7 +63,7 @@ Input und Output über Browse wählen (getrennte Verzeichnisse). Workers (Standa
 python batch.py INPUT --out OUTPUT --workers 2 --iterations 25 --slot 0
 ```
 
-![Batch Converter](assets/sound-matcher/batch.jpg)
+![Batch Converter](../assets/sound-matcher/batch.jpg)
 
 ### DSP / Research
 
@@ -106,15 +106,15 @@ Select Use existing RTD and import a copy of a FINAL kit. Set channel 1–10, sl
 
 RC7 FIX1 writes RDTK according to the binary audit; the older patch is not required for this version. Clean-PC and target roundtrip tests remain open. Use existing RTD / Import RTD with a copy of a FINAL kit to preserve other channels and master. Verify batch assignments and internal templates.
 
-![Studio](assets/sound-matcher/studio.jpg)
+![Studio](../assets/sound-matcher/studio.jpg)
 
-![Analysis](assets/sound-matcher/analysis.jpg)
+![Analysis](../assets/sound-matcher/analysis.jpg)
 
 ### Kit Builder
 
 Import RTD loads a full base kit. WAV assigns references to the ten rows; Edit changes all 24 parameters, Original and Preview audition the result. Select Quality and Optimize all to process assigned sounds sequentially; unassigned rows retain their existing base or edited values. Save project stores version 2 projects with embedded WAV data and SHA-256; Open project restores and checks them. Set name and slot, then Export RTD to create a complete kit.
 
-![Kit Builder](assets/sound-matcher/kit-builder.jpg)
+![Kit Builder](../assets/sound-matcher/kit-builder.jpg)
 
 ### Batch Converter
 
@@ -124,7 +124,7 @@ Choose separate Input and Output directories via Browse. Set Workers (default 2)
 python batch.py INPUT --out OUTPUT --workers 2 --iterations 25 --slot 0
 ```
 
-![Batch Converter](assets/sound-matcher/batch.jpg)
+![Batch Converter](../assets/sound-matcher/batch.jpg)
 
 ### DSP / Research
 
