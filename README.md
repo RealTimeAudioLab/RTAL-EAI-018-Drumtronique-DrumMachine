@@ -13,7 +13,7 @@ DRUMTRONIQUE is an independent, standalone ten-channel drum synthesizer and perf
 ## Quick start
 
 1. Download the [firmware and Factory Library](https://github.com/RealTimeAudioLab/RTAL-EAI-018-Drumtronique-DrumMachine/releases).
-2. Follow [BUILD.md](../schematic/BUILD.md) and [hardware notes](../schematic/HARDWARE.md). Back up SD; no data migration required.
+2. Follow [BUILD.md](schematic/BUILD.md) and [hardware notes](schematic/HARDWARE.md). Back up SD; no data migration required.
 3. Compile the matching sketch folder and INO, upload, verify MIDI and audio.
 4. For PC sound design, download the **complete RC7 FIX1 Windows ZIP** from [Releases](https://github.com/RealTimeAudioLab/RTAL-EAI-018-Drumtronique-DrumMachine/releases), extract and start the EXE next to `_internal`.
 
@@ -38,42 +38,42 @@ DRUMTRONIQUE is an independent, standalone ten-channel drum synthesizer and perf
 
 ## Documentation
 
-- [Build](../schematic/BUILD.md)
-- [MIDI chart PDF](../midi/DRUMTRONIQUE_MIDI_Implementation_Chart.pdf) · [XLSX](../midi/DRUMTRONIQUE_MIDI_Implementation_Chart.xlsx)
-- [Hardware schematic and modification](../schematic/HARDWARE.md)
+- [Build](schematic/BUILD.md)
+- [MIDI chart PDF](midi/DRUMTRONIQUE_MIDI_Implementation_Chart.pdf) · [XLSX](midi/DRUMTRONIQUE_MIDI_Implementation_Chart.xlsx)
+- [Hardware schematic and modification](schematic/HARDWARE.md)
 
-- [Sound Matcher Manual (DE, PDF)](../docs/DRUMTRONIQUE_Sound_Matcher_Manual_DE.pdf)
-- [Sound Matcher Manual (EN, PDF)](../docs/DRUMTRONIQUE_Sound_Matcher_Manual_EN.pdf)
-- [Sound Matcher guide / overview](../sound-matcher/SOUND_MATCHER.md)
+- [Sound Matcher Manual (DE, PDF)](docs/DRUMTRONIQUE_Sound_Matcher_Manual_DE.pdf)
+- [Sound Matcher Manual (EN, PDF)](docs/DRUMTRONIQUE_Sound_Matcher_Manual_EN.pdf)
+- [Sound Matcher guide / overview](sound-matcher/SOUND_MATCHER.md)
 
-- [Bedienungshandbuch (DE, PDF)](../docs/DRUMTRONIQUE_V1_0_1_Manual_DE.pdf)
-- [User Manual (EN, PDF)](../docs/DRUMTRONIQUE_V1_0_1_Manual_EN.pdf)
-- [DSP Architecture & Performance Analysis (DE, PDF)](../docs/DRUMTRONIQUE_V1_0_1_DSP_Architecture_Performance_DE.pdf)
-- [DSP Architecture & Performance Analysis (EN, PDF)](../docs/DRUMTRONIQUE_V1_0_1_DSP_Architecture_Performance_EN.pdf)
-- [MIDI implementation](../midi/MIDI_IMPLEMENTATION.md)
+- [Bedienungshandbuch (DE, PDF)](docs/DRUMTRONIQUE_V1_0_1_Manual_DE.pdf)
+- [User Manual (EN, PDF)](docs/DRUMTRONIQUE_V1_0_1_Manual_EN.pdf)
+- [DSP Architecture & Performance Analysis (DE, PDF)](docs/DRUMTRONIQUE_V1_0_1_DSP_Architecture_Performance_DE.pdf)
+- [DSP Architecture & Performance Analysis (EN, PDF)](docs/DRUMTRONIQUE_V1_0_1_DSP_Architecture_Performance_EN.pdf)
+- [MIDI implementation](midi/MIDI_IMPLEMENTATION.md)
 - [Credits](CREDITS.md) · [GPL license](LICENSE)
 
 ## Interface tour
 
-The enclosure and eleven interface illustrations below are retouched visualizations supplied by RealTimeAudioLab; they are for presentation and may differ in styling or proportions from the live display. The MIDI and system-monitor illustrations are also retouched visualizations. Original reference photographs are also available in [assets/hardware](../assets/hardware/).
+The enclosure and eleven interface illustrations below are retouched visualizations supplied by RealTimeAudioLab; they are for presentation and may differ in styling or proportions from the live display. The MIDI and system-monitor illustrations are also retouched visualizations. Original reference photographs are also available in [assets/hardware](assets/hardware/).
 
 ### Sound editor
 
 Select one of ten drum channels. Edit oscillator, noise and mix parameters with a four-slider layout; hold parameter labels for contextual help.
 
-![Sound editor](../assets/gui/main.jpg)
+![Sound editor](assets/gui/main.jpg)
 
 ### Step sequencer
 
 Program rhythm variations, mute or solo tracks, choose recording mode and access live tools. Step navigation appears only when multiple pages are needed.
 
-![Step sequencer](../assets/gui/sequencer.jpg)
+![Step sequencer](assets/gui/sequencer.jpg)
 
 ### Sequencer menu
 
 Timing, MIDI and diagnostics are grouped separately to keep the performance surface clear.
 
-![Sequencer menu](../assets/gui/menu.jpg)
+![Sequencer menu](assets/gui/menu.jpg)
 
 ### Timing setup
 
