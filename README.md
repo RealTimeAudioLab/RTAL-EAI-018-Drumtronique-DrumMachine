@@ -1,8 +1,8 @@
 # RealTimeAudioLab DRUMTRONIQUE
 
-**V1.0.1 FINAL · 1 December 2026 · GPL-3.0-only · Documentation REV4**
+**Real-time drum synthesis · Advanced sequencing · Live performance**
 
-*Real-time drum synthesis · Advanced sequencing · Live performance*
+**V1.0.1 FINAL · 1 December 2026**
 
 ![DRUMTRONIQUE enclosure visualization and MAIN sound editor](assets/gui/device-front.jpg)
 
