@@ -17,7 +17,7 @@ DRUMTRONIQUE is an independent, standalone ten-channel drum synthesizer and perf
 3. Compile the matching sketch folder and INO, upload, verify MIDI and audio.
 4. For PC sound design, download the **complete RC7 FIX1 Windows ZIP** from [Releases](https://github.com/RealTimeAudioLab/RTAL-EAI-018-Drumtronique-DrumMachine/releases), extract and start the EXE next to `_internal`.
 
-## V1.0.1 maintenance update
+## V1.0.2 maintenance update
 
 - **Kit validation:** All 240 sound values and master must be 0–127. CRC-valid out-of-range data is rejected.
 - **Safe storage:** Write, re-read and compare temporary payload. Rotate a valid primary to .bak; never replace a good backup with a corrupt primary. Verified .tmp can remain for manual recovery. No power-loss/FAT guarantee.
