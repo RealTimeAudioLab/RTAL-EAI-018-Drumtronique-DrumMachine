@@ -194,7 +194,7 @@ Compile and upload the complete firmware source. Verify MIDI reception, audio ou
 
 DIN MIDI and USB MIDI Device share the same engine. Send notes 53–62 to trigger the ten drums; CC14 selects the edit drum; CC7 controls master level; CC32 selects kit (0), pattern (1) or song (2) bank and Program Change selects a slot. The 24 sound parameters are assignable through MIDI Learn. USB MIDI and DIN MIDI support clock and transport; use a single clock master. In INT, CLOCK OUT sends clock and start/stop over both interfaces. EXT does not echo incoming clock. USB MIDI Host, USB audio, MIDI Thru, sequencer note transmission, CC feedback and SysEx are not included in V1.0.0.
 
-See the [MIDI implementation](../midi/MIDI_IMPLEMENTATION.md) for complete factory mappings and performance CCs.
+See the [MIDI implementation](midi/MIDI_IMPLEMENTATION.md) for complete factory mappings and performance CCs.
 
 ## Release scope and attribution
 
