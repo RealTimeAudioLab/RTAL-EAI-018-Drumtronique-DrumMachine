@@ -153,7 +153,7 @@ Choose separate Input and Output directories via Browse. Set Workers (default 2)
 
 **Research:** RC6 RESEARCH implemented B0_ORIGINAL as a standalone native C renderer: two soft-clipped square oscillators, weighted mix, one-pole low-pass and exponential decay. Prior binary audit indicates RC7 FIX1 integrates Dual Square optimization and JSON saving in Studio. No FINAL RTD export or ESP32 Dual Square synthesis.
 
-See [SOUND_MATCHER.md](../sound-matcher/SOUND_MATCHER.md) and the bilingual manuals for installation, workflows and exact algorithm details. The Windows tool is separate from the FINAL firmware release.
+See [SOUND_MATCHER.md](sound-matcher/SOUND_MATCHER.md) and the bilingual manuals for installation, workflows and exact algorithm details. The Windows tool is separate from the FINAL firmware release.
 
 ## Build and installation
 
