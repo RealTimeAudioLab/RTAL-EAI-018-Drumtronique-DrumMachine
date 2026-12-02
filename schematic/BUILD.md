@@ -28,7 +28,7 @@ EN: Extract the firmware archive, keep sketch directory and INO names identical.
 | GT911 | SDA 8, SCL 4, INT 3, RES 38 |
 | SD SPI | SCK 12, MISO 13, MOSI 11, CS 10; 8 MHz |
 
-See [hardware notes](schematic/HARDWARE.md). No ADC/audio input, USB audio or USB Host in this firmware.
+See [hardware notes](../schematic/HARDWARE.md). No ADC/audio input, USB audio or USB Host in this firmware.
 
 ## Host tests
 From extracted FINAL archive: `sh tests/run_host.sh` under Linux/WSL (POSIX shell, C++ compiler, Python 3). Host mocks do not replace target build or hardware validation.
