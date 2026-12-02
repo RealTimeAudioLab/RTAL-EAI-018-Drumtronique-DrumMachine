@@ -1,4 +1,4 @@
-# RealTimeAudioLab DRUMTRONIQUE — V1.0.0 FINAL Factory Library
+# RealTimeAudioLab DRUMTRONIQUE — V1.0.2 FINAL Factory Library
 
 [RealTimeAudioLab](https://github.com/RealTimeAudioLab) · Original drum synthesis: [Federico Ciapi (fc79)](https://github.com/fc79), with sincere thanks for his [original project](https://github.com/fc79/drumtonic).
 
