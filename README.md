@@ -2,13 +2,23 @@
 
 **Real-time drum synthesis · Advanced sequencing · Live performance**
 
-**V1.0.1 FINAL · 1 December 2026**
+**V1.0.2 FINAL · 2 December 2026 · Documentation REV5**
 
 ![DRUMTRONIQUE enclosure visualization and MAIN sound editor](assets/gui/device-front.jpg)
 
 DRUMTRONIQUE is an independent, standalone ten-channel drum synthesizer and performance sequencer for the ESP32-S3. Its sounds are generated in real time by the synthesis engine, rather than played back from sample libraries. It combines a dedicated touch interface with advanced sequencing, song arrangement, parameter automation and DIN / USB MIDI.
 
 **Original synthesis engine:** [Federico Ciapi (fc79)](https://github.com/fc79), [drumtonic](https://github.com/fc79/drumtonic). Our sincere thanks and appreciation go to Federico for his excellent engine and for making its source available under the GPL. His work is the sonic foundation of this instrument. **Port and extensions:** [RealTimeAudioLab](https://github.com/RealTimeAudioLab). See [Credits](CREDITS.md) and [original licensing notices](ORIGINAL_LICENSING.md).
+
+## Downloads
+
+| Package | Download |
+|---|---|
+| ESP32-S3 firmware source | [V1.0.2 release asset](https://github.com/RealTimeAudioLab/RTAL-EAI-018-Drumtronique-DrumMachine/releases/download/V1.0.2/RTAL_DRUMTRONIQUE_V1_0_2_FINAL.ZIP) · [repository sketch](firmware/RTAL_DRUMTRONIQUE_V1_0_2_FINAL/) |
+| Factory Library | [SD ZIP](sd_card_content/RTAL_DRUMTRONIQUE_V1_0_0_FACTORY_LIBRARY_FINAL.zip) · [installation](sd_card_content/README.md) |
+| Sound Matcher Professional for Windows | [RC7 FIX1 Windows ZIP](https://github.com/RealTimeAudioLab/RTAL-EAI-018-Drumtronique-DrumMachine/releases/download/sound-matcher-v1.0.0-rc7-fix1/DRUMTRONIQUE_Sound_Matcher.ZIP) · [pre-release notes](https://github.com/RealTimeAudioLab/RTAL-EAI-018-Drumtronique-DrumMachine/releases/tag/sound-matcher-v1.0.0-rc7-fix1) |
+| Manuals and DSP analysis | [Documentation index](docs/README.md) |
+| MIDI reference | [MIDI index](midi/README.md) |
 
 ## Quick start
 
@@ -17,13 +27,19 @@ DRUMTRONIQUE is an independent, standalone ten-channel drum synthesizer and perf
 3. Compile the matching sketch folder and INO, upload, verify MIDI and audio.
 4. For PC sound design, download the **complete RC7 FIX1 Windows ZIP** from [Releases](https://github.com/RealTimeAudioLab/RTAL-EAI-018-Drumtronique-DrumMachine/releases), extract and start the EXE next to `_internal`.
 
-## V1.0.2 maintenance update
+## V1.0.2 – Pattern & Song Browse Auto-Repeat
+
+Tap either slot arrow for one step; hold it for automatic increment/decrement. Release stops without another step. P000–P127 and S000–S127 wrap cyclically. Only the selection and name preview change; the loaded pattern/song and playback stay unchanged until an explicit confirmed action. A new selection cancels an armed confirmation. Repeat timing matches the KIT Manager.
+
+RC1 was confirmed operational on 2 December 2026. FINAL changes only identification. See [validation](VALIDATION.md) for the limits of testing.
+
+## V1.0.1 – Release Quality & Reliability (retained)
 
 - **Kit validation:** All 240 sound values and master must be 0–127. CRC-valid out-of-range data is rejected.
 - **Safe storage:** Write, re-read and compare temporary payload. Rotate a valid primary to .bak; never replace a good backup with a corrupt primary. Verified .tmp can remain for manual recovery. No power-loss/FAT guarantee.
 - **Dual-core transfer:** Single-flight mailbox, 32-bit token (30-bit ID, 2-bit phase), atomic claim/cancel and release/acquire. 150 ms timeout before claim; control waits after claim. Audio never waits on GUI/SD. 512 bytes additional queue payload. Stalled audio may still block control.
 - **Recall and diagnostics:** Internal K000–K002 slots persist with RECALL ON; valid SD files take priority. USB TX counts failed writes on an active USB connection since RESET MAX. Historical monitor image shows earlier layout.
-- **Validation:** User confirmed RC1 operational on 1 Dec 2026. FINAL changes no program logic. Earlier FINAL host results included; individual hardware checks and separate FINAL target build not documented. DSP and factory data unchanged.
+- **Validation:** V1.0.1 RC1 was confirmed operational on 1 Dec 2026; the changes are retained in V1.0.2. DSP and factory data unchanged.
 
 ## Highlights
 
@@ -42,16 +58,18 @@ DRUMTRONIQUE is an independent, standalone ten-channel drum synthesizer and perf
 - [MIDI chart PDF](midi/DRUMTRONIQUE_MIDI_Implementation_Chart.pdf) · [XLSX](midi/DRUMTRONIQUE_MIDI_Implementation_Chart.xlsx)
 - [Hardware schematic and modification](schematic/HARDWARE.md)
 
-- [Sound Matcher Manual (DE, PDF)](docs/DRUMTRONIQUE_Sound_Matcher_Manual_DE.pdf)
-- [Sound Matcher Manual (EN, PDF)](docs/DRUMTRONIQUE_Sound_Matcher_Manual_EN.pdf)
-- [Sound Matcher guide / overview](sound-matcher/SOUND_MATCHER.md)
+- [Sound Matcher Manual (DE, PDF)](sound_matcher/DRUMTRONIQUE_Sound_Matcher_Manual_DE.pdf)
+- [Sound Matcher Manual (EN, PDF)](sound_matcher/DRUMTRONIQUE_Sound_Matcher_Manual_EN.pdf)
+- [Sound Matcher guide / overview](sound_matcher/README.md)
 
-- [Bedienungshandbuch (DE, PDF)](docs/DRUMTRONIQUE_V1_0_1_Manual_DE.pdf)
-- [User Manual (EN, PDF)](docs/DRUMTRONIQUE_V1_0_1_Manual_EN.pdf)
-- [DSP Architecture & Performance Analysis (DE, PDF)](docs/DRUMTRONIQUE_V1_0_1_DSP_Architecture_Performance_DE.pdf)
-- [DSP Architecture & Performance Analysis (EN, PDF)](docs/DRUMTRONIQUE_V1_0_1_DSP_Architecture_Performance_EN.pdf)
+- [Bedienungshandbuch (DE, PDF)](docs/DRUMTRONIQUE_V1_0_2_Manual_DE.pdf)
+- [User Manual (EN, PDF)](docs/DRUMTRONIQUE_V1_0_2_Manual_EN.pdf)
+- [DSP Architecture & Performance Analysis (DE, PDF)](docs/DRUMTRONIQUE_V1_0_2_DSP_Architecture_Performance_DE.pdf)
+- [DSP Architecture & Performance Analysis (EN, PDF)](docs/DRUMTRONIQUE_V1_0_2_DSP_Architecture_Performance_EN.pdf)
 - [MIDI implementation](midi/MIDI_IMPLEMENTATION.md)
 - [Credits](CREDITS.md) · [GPL license](LICENSE)
+
+- [Changelog](CHANGELOG.md) · [File formats](FILE_FORMATS.md) · [Validation](VALIDATION.md) · [Image provenance](PHOTO_SOURCES.md) · [Host tests](tests/README.md)
 
 ## Interface tour
 
@@ -89,13 +107,13 @@ Shape individual hits with probability, ratchets and positive microtiming; separ
 
 ### Pattern manager
 
-Browse by name, load, save, rename and prepare live pattern changes.
+Browse by name, tap or hold the slot arrows for auto-repeat, load, save, rename and prepare live pattern changes.
 
 ![Pattern manager](assets/gui/pattern-manager.jpg)
 
 ### Song arranger
 
-Build arrangements of up to 16 positions. Browse song names before loading; the active song remains separate.
+Build arrangements of up to 16 positions. Tap or hold the slot arrows to browse song names before loading; the active song remains separate.
 
 ![Song arranger](assets/gui/song-arranger.jpg)
 
@@ -153,7 +171,7 @@ Choose separate Input and Output directories via Browse. Set Workers (default 2)
 
 **Research:** RC6 RESEARCH implemented B0_ORIGINAL as a standalone native C renderer: two soft-clipped square oscillators, weighted mix, one-pole low-pass and exponential decay. Prior binary audit indicates RC7 FIX1 integrates Dual Square optimization and JSON saving in Studio. No FINAL RTD export or ESP32 Dual Square synthesis.
 
-See [SOUND_MATCHER.md](sound_matcher/README.md) and the bilingual manuals for installation, workflows and exact algorithm details. The Windows tool is separate from the FINAL firmware release.
+See [Sound Matcher guide](sound_matcher/README.md) and the bilingual manuals for installation, workflows and exact algorithm details. The Windows tool is separate from the FINAL firmware release.
 
 ## Build and installation
 
@@ -174,7 +192,7 @@ The supplied pin header documents the display/touch wiring and the enabled GPIO5
 
 ### SD card
 
-**Back up the SD card first.** Extract the separate V1.0.1 FINAL Factory Library and copy its `RTAL_DRUMTRONIQUE` folder to the SD root without overwriting personal data.
+**Back up the SD card first.** Extract the unchanged Factory Library (compatible with V1.0.0–V1.0.2) and copy its `RTAL_DRUMTRONIQUE` folder to the SD root without overwriting personal data.
 
 ```text
 SD root/
@@ -192,7 +210,7 @@ Compile and upload the complete firmware source. Verify MIDI reception, audio ou
 
 ## MIDI and interoperability
 
-DIN MIDI and USB MIDI Device share the same engine. Send notes 53–62 to trigger the ten drums; CC14 selects the edit drum; CC7 controls master level; CC32 selects kit (0), pattern (1) or song (2) bank and Program Change selects a slot. The 24 sound parameters are assignable through MIDI Learn. USB MIDI and DIN MIDI support clock and transport; use a single clock master. In INT, CLOCK OUT sends clock and start/stop over both interfaces. EXT does not echo incoming clock. USB MIDI Host, USB audio, MIDI Thru, sequencer note transmission, CC feedback and SysEx are not included in V1.0.0.
+DIN MIDI and USB MIDI Device share the same engine. Send notes 53–62 to trigger the ten drums; CC14 selects the edit drum; CC7 controls master level; CC32 selects kit (0), pattern (1) or song (2) bank and Program Change selects a slot. The 24 sound parameters are assignable through MIDI Learn. USB MIDI and DIN MIDI support clock and transport; use a single clock master. In INT, CLOCK OUT sends clock and start/stop over both interfaces. EXT does not echo incoming clock. USB MIDI Host, USB audio, MIDI Thru, sequencer note transmission, CC feedback and SysEx are not included in V1.0.2.
 
 See the [MIDI implementation](midi/MIDI_IMPLEMENTATION.md) for complete factory mappings and performance CCs.
 

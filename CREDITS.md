@@ -9,6 +9,8 @@
 
 **EN:** Our sincere thanks and appreciation go to Federico Ciapi. His carefully crafted drum synthesis and decision to share its source under the GPL form the sonic foundation of DRUMTRONIQUE. This project would not exist in its present form without his work. We acknowledge the original DSP engine, associated tables and factory kit data and retain their provenance and licensing.
 
+Original engine source baseline: [`faff70b6ddb8e93e6ae6aa6a38990541264f1ca1`](https://github.com/fc79/drumtonic/tree/faff70b6ddb8e93e6ae6aa6a38990541264f1ca1).
+
 ## RealTimeAudioLab — ESP32-S3 port and extensions
 
 [RealTimeAudioLab](https://github.com/RealTimeAudioLab)
@@ -19,7 +21,7 @@ EN: ESP32-S3 adaptation and integration, ten drum channels, touchscreen GUI, SD 
 
 ## Licensing / Lizenz
 
-GPL-3.0-only. See [LICENSE](LICENSE). Original licensing and attribution notices are retained verbatim in [ORIGINAL_LICENSING.md](ORIGINAL_LICENSING.md), including upstream projects and third-party names; the list describes the upstream tree, not necessarily components shipped in this port. Original names in those notices and the legacy SD path are not DRUMTRONIQUE branding. Upstream logos are not included. No endorsement by the upstream author or other named parties is implied. If distributing firmware binaries, comply with GPLv3 corresponding-source obligations.
+GPL-3.0-only. See [LICENSE](LICENSE). Original licensing and attribution notices are retained verbatim in [ORIGINAL_LICENSING.md](ORIGINAL_LICENSING.md), including upstream projects and third-party names; the list describes the upstream tree, not necessarily components shipped in this port. Original names in those notices are not DRUMTRONIQUE branding. Upstream logos are not included. No endorsement by the upstream author or other named parties is implied. If distributing firmware binaries, comply with GPLv3 corresponding-source obligations.
 
 ## Companion Sound Matcher / Ergänzender Sound Matcher
 

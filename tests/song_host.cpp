@@ -1,0 +1,5 @@
+#include "../DT_SeqCore.h"
+#include <cassert>
+#include <cstdio>
+void hit(DTSeqCore &s,uint8_t *out){auto n=s.hits;for(int i=0;i<5000&&s.hits==n&&s.running;i++)s.quantum(out);}
+int main(){DTSeqCore s;uint8_t out[10];s.songMode=true;s.song.length=3;s.song.var[0]=2;s.song.var[1]=0;s.song.var[2]=3;s.song.repeats[0]=2;s.song.repeats[1]=1;s.song.repeats[2]=1;s.song.loop=0;s.p.tempo=300;s.p.length[2]=32;s.p.length[0]=16;s.p.length[3]=64;s.start(true);for(int i=0;i<144;i++){hit(s,out);assert(s.currentVar==(i<64?2:i<80?0:3));}hit(s,out);assert(!s.running&&s.songEnded&&s.hits==144);s.song.loop=1;s.start(true);for(int i=0;i<145;i++)hit(s,out);assert(s.running&&s.currentVar==2&&s.songPos==0);s.stop();s.setExternal(true);s.clock(0xFA,0);s.clock(0xF8,20000);s.quantum(out);assert(s.currentVar==2&&s.current==0);s.clock(0xFC,30000);assert(!s.running);s.clock(0xFB,40000);s.clock(0xF8,50000);s.quantum(out);assert(s.current==1);puts("PASS song: ordered repeats, mixed lengths, END, LOOP, external transport");}
